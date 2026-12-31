@@ -1,0 +1,2 @@
+- solved by @Cooku222
+- Flag: `brunner{Guldsmeden_Hotels}`
