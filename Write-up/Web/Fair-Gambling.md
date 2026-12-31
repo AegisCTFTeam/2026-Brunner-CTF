@@ -116,6 +116,6 @@ async function main() {
 main();
 ```
 
-![images](../../Fair-Gambling.jpg)
+![images](../../images/Fair-Gambling.jpg)
 
 - Flag: `brunner{l3ts_g0_g4mbl1ng}`
