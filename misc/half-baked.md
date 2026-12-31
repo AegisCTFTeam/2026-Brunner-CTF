@@ -1,0 +1,3 @@
+- solved by @Cooku222
+
+- Flag: `brunner{d0ugh_butt3r_sug4r_c1nn4mon_cr34m_c4r4m3l}`
